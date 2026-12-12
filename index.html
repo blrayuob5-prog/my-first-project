@@ -2,7 +2,8 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <title>موقعي الأول - أيوب</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أيوب | مطور واجهات ويب</title>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -13,6 +14,7 @@
       align-items: center;
       min-height: 100vh;
       margin: 0;
+      padding: 16px;
     }
     .card {
       background: #ffffff;
@@ -20,18 +22,55 @@
       border-radius: 12px;
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
       max-width: 500px;
+      width: 100%;
       text-align: center;
     }
     h1 {
       color: #0969da;
       margin-top: 0;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: #4b5563;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+    .skills {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .skill-tag {
+      background-color: #eff6ff;
+      color: #1d4ed8;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #0969da;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: bold;
     }
   </style>
 </head>
 <body>
   <div class="card">
-    <h1>مرحباً بكم في مشروعي الأول على GitHub</h1>
-    <p>هذه أول صفحة ويب أقوم ببنائها وتنسيقها ورفعها بنفسي.</p>
+    <h1>مرحباً، أنا أيوب</h1>
+    <p class="subtitle">أقوم ببناء وتصميم صفحات ويب بسيطة وسريعة الاستجابة لعرض المشاريع والخدمات.</p>
+    <div class="skills">
+      <span class="skill-tag">HTML5</span>
+      <span class="skill-tag">CSS3</span>
+      <span class="skill-tag">GitHub Pages</span>
+    </div>
+    <a href="https://github.com/birayuob5-prog" class="btn" target="_blank">تصفح حسابي على GitHub</a>
   </div>
 </body>
 </html>
